@@ -160,7 +160,7 @@ The first approach is the most common. To our knowledge, the second approach has
 
 * develop a robust distance measure that account for the local structural information
 * develop noise model for oject-based model (perturbation approach) in a stochastic framework
-* test the approach on field GPR data ((check that)[http://muri.materials.cmu.edu/?p=186])
+* test the approach on field GPR data ([check that](http://muri.materials.cmu.edu/?p=186))
 
 
 
