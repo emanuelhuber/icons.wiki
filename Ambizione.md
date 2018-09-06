@@ -123,7 +123,7 @@ Accounting for all possible sources of uncertainty results in complex models wit
   * show the link to approximate Bayesian computation (ABC)
   * application of conditional independence to measure asymmetric relationships between variables
   * design distance measures for meaningful clustering of the parameters/data (e.g., 3D raster data, time-series. Distances based on dimensionality reduction)
-  * signature based approach: Bayesian learning potential vs. time or vs. event types ((Maina et al., 2017)[http://adsabs.harvard.edu/abs/2017EGUGA..1913877H])
+  * signature based approach: Bayesian learning potential vs. time or vs. event types ([Maina et al., 2017](http://adsabs.harvard.edu/abs/2017EGUGA..1913877H))
   * (better with significance measures)
 * develop strategy to design future measurements (monitoring network: where and what to measure). Quantify the non-linear relationship between response and data with machine learning.
 * reduce parameter uncertainty space by fixing some parameters or shrink prior probability distributions. Quantify the non-linear relationship between response and parameters with machine learning.
