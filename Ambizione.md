@@ -191,6 +191,10 @@ Literature to check: [REF1](http://www.oxford-man.ox.ac.uk/sites/default/files/e
 
 ## C. (maybe as applications, not yet clear, just some vague ideas) RISK QUANTIFICATION IN DRINKING WATER SUPPLY
 
+> [Water safety is the] Water supply that protects water availability and human health with a high degree of practical certainty" 
+>
+> <cite>TECHNEAU, 2009_Hokstad-et-al_methods-for-risk-analysis-drinking-water-systems.pdf </cite>
+
 *Scope: hydrogeology, water supply*
 
 * Online monitoring: combine model + measurements to extract patterns/signatures for risk assessment
@@ -213,8 +217,17 @@ stress)
 * Using past history + modeling > define anomalous situation
 * Online pattern learning
 
+### 3. Groundwater protection zone
 
-### 3. Stress tests for water supply network
+Account for:
+
+* use conflicts
+* max necessary groundwater withdrawal (defines max extent protection zone)
+* financial compensation (is really uncertain and case dependent) for use restriction of the property
+* financial loss because groundwater protection zone stop the city expansion 
+
+
+### 4. Stress tests for water supply network
 
 **Research questions**:
 
@@ -226,5 +239,11 @@ stress)
 * Model the impact of contamination, droughts, floods on the water supply network: how much water can be still supplied?
 * Quantify the degree of redundancy of the infrastructure as a function of the *accepted residual risk*
 
+
+distinguish between risk probability and impact.
+  * Micro-pollution: high probability (discharge waste water treatment plant) but low impact
+  * Freon contamination: very low probability but large impact
+
+Zentrales Ziel der Wasserversorgung ist die Garantierung der qualitativen und quantitativen Versorgungssicherheit. Die bisherigen Methoden zur Beurteilung der Versorgungssicherheit (Normal- und Maximallastfall) mögen für eine einzelne Wasserversorgung genügen, für ein grosses und komplexes System sind sie aber zu ungenau und basieren auf subjektiven Annahmen. Es wird deshalb eine Beurteilung der Versorgungssicherheit verlangt, welche die Systemeigenschaften und die Ausfallrisiken objektiv berücksichtigt und so als Basis für die zukünftigen System- und Investitionsentscheide dienen kann. 2012_oxand_risikobasierte-analyse-wasserversorgungsicherhiet.pdf
 
 
